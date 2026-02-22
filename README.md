@@ -7,7 +7,8 @@ Adoro explorar novos projetos e compartilhar conhecimento! 🚀
 
 ## Sobre mim
 
-- 💻 Estudante de Desenvolvimento de Sistemas
+- 💻 Tecnica em  Desenvolvimento de Sistemas
+- 💻 Estudante de Ciência da Computação
 - 🌱 Aprendendo Laravel, Git, Python,Java  e outras tecnologias  
 - 🎯 Foco em desenvolvimento web e de aplicativos
 - ✨ Sempre buscando novos desafios e vitorias
